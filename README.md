@@ -86,6 +86,7 @@
 * [GitHub accelerator for document mining](https://github.com/microsoft/Document-Knowledge-Mining-Solution-Accelerator)
 * [GitHub accelerator for multi-agent RAG](https://github.com/MSUSAzureAccelerators/Azure-Cognitive-Search-Azure-OpenAI-Accelerator)
 * [GitHub accelerator for RAG chat](https://github.com/Azure-Samples/azure-search-openai-demo)
+* [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Prompt flow
 * [Azure’s PromptFlow: Deploying LLM Applications in Production](https://www.advancinganalytics.co.uk/blog/2023/10/30/azure-machine-learning-prompt-flow-a-comprehensive-guide)
